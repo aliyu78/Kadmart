@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Admin — KadMart 4.0</title><link rel="stylesheet" href="css/style.css"/></head>
+<body>
+  <header class="nav small"><div class="nav-left"><h2>Admin</h2></div></header>
+
+  <main class="container">
+    <section>
+      <h3>Sellers</h3>
+      <div id="adminSellers" class="grid"></div>
+    </section>
+
+    <section>
+      <h3>Riders</h3>
+      <div id="adminRiders" class="grid"></div>
+    </section>
+
+    <section>
+      <h3>Orders</h3>
+      <div id="adminOrders"></div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+  <script>document.addEventListener('DOMContentLoaded', ()=>renderAdmin());</script>
+</body>
+</html>

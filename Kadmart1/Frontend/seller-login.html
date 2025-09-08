@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Seller Login — KadMart 4.0</title><link rel="stylesheet" href="css/style.css"/></head>
+<body>
+  <header class="nav small"><div class="nav-left"><h2>Seller Login</h2></div><nav class="nav-right"><a href="seller-register.html">Create account</a></nav></header>
+
+  <main class="container form-container">
+    <form id="loginForm">
+      <label>Username</label><input id="loginUsername" required />
+      <label>Password</label><input id="loginPassword" type="password" required />
+      <button type="submit" class="btn primary">Login</button>
+    </form>
+  </main>
+
+  <script src="js/app.js"></script>
+  <script>document.addEventListener('DOMContentLoaded', ()=>initLoginForm());</script>
+</body>
+</html>

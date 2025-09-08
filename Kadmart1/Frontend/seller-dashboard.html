@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Seller Dashboard — KadMart 4.0</title><link rel="stylesheet" href="css/style.css"/></head>
+<body>
+  <header class="nav small">
+    <div class="nav-left"><h2>Seller Dashboard</h2></div>
+    <nav class="nav-right"><a href="shop.html">Marketplace</a><a href="#" id="logoutBtn">Logout</a></nav>
+  </header>
+
+  <main class="container">
+    <section class="form-container">
+      <h3 id="dashboardShopName">My Shop</h3>
+      <p id="dashboardShopMeta"></p>
+    </section>
+
+    <section class="form-container">
+      <h3>Add Product</h3>
+      <form id="addProductForm">
+        <label>Product name</label><input id="prodName" required />
+        <label>Price (₦)</label><input id="prodPrice" type="number" required />
+        <label>Image URL</label><input id="prodImg" required />
+        <label>Category</label>
+        <select id="prodCategory"><option>Groceries</option><option>Electronics</option><option>Fashion</option><option>Home & Living</option></select>
+        <button type="submit" class="btn primary">Add product</button>
+      </form>
+    </section>
+
+    <section>
+      <h3>Your products</h3>
+      <div id="sellerProducts" class="product-grid"></div>
+    </section>
+
+    <section class="form-container">
+      <h3>Your orders</h3>
+      <div id="sellerOrders"></div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+  <script>document.addEventListener('DOMContentLoaded', ()=>initSellerDashboard());</script>
+</body>
+</html>

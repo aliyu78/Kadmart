@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>KadMart 4.0 — Home</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-left">
+      <img src="images/logo.png" alt="KadMart" class="logo">
+      <div class="brand">
+        <h1>KadMart <span>4.0</span></h1>
+        <p class="tag">Kaduna's Marketplace</p>
+      </div>
+    </div>
+    <nav class="nav-right">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="sellers.html">Sellers</a>
+      <a href="riders.html">Riders</a>
+      <a href="seller-login.html" class="seller-link">Seller Login</a>
+      <a href="#" class="cart-toggle">Cart (<span class="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-left">
+        <h2>Buy Local. Support Local. Fast Delivery.</h2>
+        <p>Groceries, electronics, fashion & home — from trusted Kaduna sellers.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="shop.html">Start Shopping</a>
+          <a class="btn ghost" href="seller-register.html">Sell on KadMart</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <img src="images/sample-product1.jpg" alt="hero" class="hero-img">
+      </div>
+    </section>
+
+    <section class="container features">
+      <div class="feature">
+        <div class="f-ico">🛒</div>
+        <h3>Wide selection</h3>
+        <p>Products from many local sellers across Kaduna.</p>
+      </div>
+      <div class="feature">
+        <div class="f-ico">🚴‍♂️</div>
+        <h3>Bike delivery</h3>
+        <p>Affordable deliveries with local riders.</p>
+      </div>
+      <div class="feature">
+        <div class="f-ico">🔒</div>
+        <h3>Secure & simple</h3>
+        <p>All data kept in your browser for this demo.</p>
+      </div>
+    </section>
+
+    <section class="container categories">
+      <h3>Shop by category</h3>
+      <div class="cta-grid">
+        <a class="card" href="shop.html?cat=Groceries">🥦 Groceries</a>
+        <a class="card" href="shop.html?cat=Electronics">📱 Electronics</a>
+        <a class="card" href="shop.html?cat=Fashion">👗 Fashion</a>
+        <a class="card" href="shop.html?cat=Home & Living">🏠 Home & Living</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Slide-in Cart Sidebar -->
+  <aside id="cartSidebar" class="cart-sidebar">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button id="closeCart" class="btn">Close</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <p>Subtotal: ₦<span id="sidebarSubtotal">0</span></p>
+      <button id="goToCheckout" class="btn primary">Checkout</button>
+    </div>
+  </aside>
+
+  <footer>
+    <div class="footer-content container">
+      <p>© 2025 KadMart 4.0 — Kaduna Marketplace</p>
+      <p>Support: +234 800 000 0000 • Rider sample: +234 701 234 5678</p>
+      <nav>
+        <a href="index.html">Home</a> |
+        <a href="shop.html">Shop</a> |
+        <a href="sellers.html">Sellers</a> |
+        <a href="riders.html">Riders</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox"><span class="lb-close">×</span><img id="lb-img"><div id="lb-caption"></div></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
